@@ -1,0 +1,23 @@
+# secrets
+.env
+.env.*
+*.key
+*.pem
+*.jks
+*.keystore
+credentials*.json
+
+# temporary and system files
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# editor and tool folders
+.vscode/
+.idea/
+.claude/
+node_modules/
